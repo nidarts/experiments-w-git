@@ -1,8 +1,8 @@
-# *.txt
-# index.js
-# bin/main.html
-# */*.txt
 bin/
 help-for-git.txt
 .gitignore
 *.jpg
+# *.txt
+# index.js
+# bin/main.html
+# */*.txt
